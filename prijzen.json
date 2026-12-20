@@ -1,0 +1,915 @@
+{
+  "feedVersion": "2026.51-live",
+  "weekNumber": 51,
+  "year": 2026,
+  "currency": "EUR",
+  "stores": [
+    "AH",
+    "JUMBO",
+    "LIDL",
+    "ALDI"
+  ],
+  "prices": {
+    "knoflook": {
+      "AH": 1.19,
+      "JUMBO": 1.09,
+      "LIDL": 0.85,
+      "ALDI": 0.85,
+      "promotions": {}
+    },
+    "paprika": {
+      "AH": 1.29,
+      "JUMBO": 1.19,
+      "LIDL": 0.89,
+      "ALDI": 0.89,
+      "promotions": {}
+    },
+    "paprikapoeder": {
+      "AH": 1.69,
+      "JUMBO": 1.59,
+      "LIDL": 1.19,
+      "ALDI": 1.15,
+      "promotions": {}
+    },
+    "spaghetti": {
+      "AH": 1.39,
+      "JUMBO": 1.35,
+      "LIDL": 0.99,
+      "ALDI": 0.99,
+      "promotions": {}
+    },
+    "penne": {
+      "AH": 1.49,
+      "JUMBO": 1.42,
+      "LIDL": 1.09,
+      "ALDI": 1.05,
+      "promotions": {}
+    },
+    "tagliatelle": {
+      "AH": 1.79,
+      "JUMBO": 1.69,
+      "LIDL": 1.29,
+      "ALDI": 1.29,
+      "promotions": {}
+    },
+    "gnocchi": {
+      "AH": 1.99,
+      "JUMBO": 1.89,
+      "LIDL": 1.49,
+      "ALDI": 1.45,
+      "promotions": {}
+    },
+    "orzo": {
+      "AH": 1.89,
+      "JUMBO": 1.79,
+      "LIDL": 1.39,
+      "ALDI": 1.39,
+      "promotions": {}
+    },
+    "risottorijst": {
+      "AH": 2.49,
+      "JUMBO": 2.39,
+      "LIDL": 1.89,
+      "ALDI": 1.95,
+      "promotions": {}
+    },
+    "basmatirijst": {
+      "AH": 2.29,
+      "JUMBO": 2.19,
+      "LIDL": 1.79,
+      "ALDI": 1.75,
+      "promotions": {}
+    },
+    "noedels": {
+      "AH": 1.89,
+      "JUMBO": 1.79,
+      "LIDL": 1.39,
+      "ALDI": 1.45,
+      "promotions": {}
+    },
+    "bami noedels": {
+      "AH": 1.79,
+      "JUMBO": 1.69,
+      "LIDL": 1.29,
+      "ALDI": 1.29,
+      "promotions": {}
+    },
+    "couscous": {
+      "AH": 1.79,
+      "JUMBO": 1.69,
+      "LIDL": 1.29,
+      "ALDI": 1.29,
+      "promotions": {}
+    },
+    "krieltjes": {
+      "AH": 1.99,
+      "JUMBO": 1.89,
+      "LIDL": 1.49,
+      "ALDI": 1.45,
+      "promotions": {}
+    },
+    "aardappelen": {
+      "AH": 2.49,
+      "JUMBO": 2.29,
+      "LIDL": 1.79,
+      "ALDI": 1.69,
+      "promotions": {}
+    },
+    "kipfilet": {
+      "AH": 4.99,
+      "JUMBO": 4.79,
+      "LIDL": 4.29,
+      "ALDI": 4.35,
+      "promotions": {}
+    },
+    "kippendijfilet": {
+      "AH": 5.29,
+      "JUMBO": 4.99,
+      "LIDL": 4.49,
+      "ALDI": 4.49,
+      "promotions": {}
+    },
+    "rundergehakt": {
+      "AH": 4.49,
+      "JUMBO": 4.49,
+      "LIDL": 3.99,
+      "ALDI": 3.89,
+      "promotions": {
+        "AH": {
+          "type": "BONUS",
+          "label": "AH Bonus · 500g",
+          "wasPrice": 5.49,
+          "validUntil": "zo 20 dec",
+          "sourceUrl": "https://www.voordeelmuis.nl/cgi-bin/v.cgi?a=w&w=17"
+        }
+      }
+    },
+    "runderreepjes": {
+      "AH": 5.79,
+      "JUMBO": 5.49,
+      "LIDL": 4.89,
+      "ALDI": 4.95,
+      "promotions": {}
+    },
+    "zalmfilet": {
+      "AH": 6.49,
+      "JUMBO": 5.99,
+      "LIDL": 5.49,
+      "ALDI": 5.69,
+      "promotions": {}
+    },
+    "garnalen": {
+      "AH": 4.99,
+      "JUMBO": 4.99,
+      "LIDL": 3.99,
+      "ALDI": 4.19,
+      "promotions": {
+        "JUMBO": {
+          "type": "RECLAME",
+          "label": "Reclamefolder · 1+1 gratis",
+          "wasPrice": 9.98,
+          "validUntil": "zo 20 dec",
+          "sourceUrl": "https://www.jumbo.com/aanbiedingen"
+        }
+      }
+    },
+    "tonijn": {
+      "AH": 2.19,
+      "JUMBO": 1.99,
+      "LIDL": 1.59,
+      "ALDI": 1.55,
+      "promotions": {}
+    },
+    "spekblokjes": {
+      "AH": 1.79,
+      "JUMBO": 2.75,
+      "LIDL": 2.29,
+      "ALDI": 2.25,
+      "promotions": {
+        "AH": {
+          "type": "BONUS",
+          "label": "AH Bonus · voordeel",
+          "wasPrice": 2.29,
+          "validUntil": "zo 20 dec",
+          "sourceUrl": "https://www.voordeelmuis.nl/cgi-bin/v.cgi?a=w&w=17"
+        }
+      }
+    },
+    "hamblokjes": {
+      "AH": 2.49,
+      "JUMBO": 2.35,
+      "LIDL": 1.89,
+      "ALDI": 1.85,
+      "promotions": {}
+    },
+    "achterham": {
+      "AH": 2.39,
+      "JUMBO": 2.25,
+      "LIDL": 1.79,
+      "ALDI": 1.79,
+      "promotions": {}
+    },
+    "rookworst": {
+      "AH": 3.29,
+      "JUMBO": 2.99,
+      "LIDL": 2.49,
+      "ALDI": 2.45,
+      "promotions": {}
+    },
+    "chorizo": {
+      "AH": 3.19,
+      "JUMBO": 2.99,
+      "LIDL": 2.49,
+      "ALDI": 2.59,
+      "promotions": {}
+    },
+    "feta": {
+      "AH": 2.39,
+      "JUMBO": 2.19,
+      "LIDL": 1.69,
+      "ALDI": 1.65,
+      "promotions": {}
+    },
+    "mozzarella": {
+      "AH": 1.49,
+      "JUMBO": 1.39,
+      "LIDL": 1.09,
+      "ALDI": 1.09,
+      "promotions": {}
+    },
+    "parmezaanse kaas": {
+      "AH": 3.49,
+      "JUMBO": 3.29,
+      "LIDL": 2.69,
+      "ALDI": 2.79,
+      "promotions": {}
+    },
+    "geraspte kaas": {
+      "AH": 2.59,
+      "JUMBO": 2.45,
+      "LIDL": 1.99,
+      "ALDI": 1.95,
+      "promotions": {}
+    },
+    "pecorino": {
+      "AH": 3.69,
+      "JUMBO": 3.49,
+      "LIDL": 2.89,
+      "ALDI": 2.95,
+      "promotions": {}
+    },
+    "kookroom": {
+      "AH": 1.29,
+      "JUMBO": 1.19,
+      "LIDL": 0.95,
+      "ALDI": 0.95,
+      "promotions": {}
+    },
+    "eieren": {
+      "AH": 2.69,
+      "JUMBO": 2.59,
+      "LIDL": 2.19,
+      "ALDI": 2.15,
+      "promotions": {}
+    },
+    "cherrytomaten": {
+      "AH": 1.79,
+      "JUMBO": 1.69,
+      "LIDL": 1.29,
+      "ALDI": 1.35,
+      "promotions": {}
+    },
+    "tomaten": {
+      "AH": 1.69,
+      "JUMBO": 1.59,
+      "LIDL": 1.19,
+      "ALDI": 1.19,
+      "promotions": {}
+    },
+    "courgette": {
+      "AH": 1.19,
+      "JUMBO": 1.09,
+      "LIDL": 0.89,
+      "ALDI": 0.85,
+      "promotions": {}
+    },
+    "aubergine": {
+      "AH": 1.39,
+      "JUMBO": 0.89,
+      "LIDL": 0.99,
+      "ALDI": 0.99,
+      "promotions": {
+        "JUMBO": {
+          "type": "RECLAME",
+          "label": "Reclamefolder · voor 0,89",
+          "wasPrice": null,
+          "validUntil": "zo 20 dec",
+          "sourceUrl": "https://www.jumbo.com/aanbiedingen"
+        }
+      }
+    },
+    "champignons": {
+      "AH": 1.59,
+      "JUMBO": 1.49,
+      "LIDL": 1.15,
+      "ALDI": 1.19,
+      "promotions": {}
+    },
+    "spinazie": {
+      "AH": 1.89,
+      "JUMBO": 1.79,
+      "LIDL": 1.39,
+      "ALDI": 1.39,
+      "promotions": {}
+    },
+    "broccoli": {
+      "AH": 1.69,
+      "JUMBO": 1.49,
+      "LIDL": 1.19,
+      "ALDI": 1.25,
+      "promotions": {}
+    },
+    "rode ui": {
+      "AH": 1.29,
+      "JUMBO": 1.19,
+      "LIDL": 0.95,
+      "ALDI": 0.89,
+      "promotions": {}
+    },
+    "ui": {
+      "AH": 1.19,
+      "JUMBO": 1.09,
+      "LIDL": 0.85,
+      "ALDI": 0.85,
+      "promotions": {}
+    },
+    "prei": {
+      "AH": 1.19,
+      "JUMBO": 1.09,
+      "LIDL": 0.85,
+      "ALDI": 0.89,
+      "promotions": {}
+    },
+    "winterpeen": {
+      "AH": 1.39,
+      "JUMBO": 1.29,
+      "LIDL": 0.99,
+      "ALDI": 0.95,
+      "promotions": {}
+    },
+    "witlof": {
+      "AH": 1.79,
+      "JUMBO": 1.69,
+      "LIDL": 1.29,
+      "ALDI": 1.25,
+      "promotions": {}
+    },
+    "zuurkool": {
+      "AH": 1.39,
+      "JUMBO": 1.29,
+      "LIDL": 0.95,
+      "ALDI": 0.95,
+      "promotions": {}
+    },
+    "doperwten": {
+      "AH": 1.49,
+      "JUMBO": 1.39,
+      "LIDL": 1.05,
+      "ALDI": 1.05,
+      "promotions": {}
+    },
+    "komkommer": {
+      "AH": 1.09,
+      "JUMBO": 0.99,
+      "LIDL": 0.79,
+      "ALDI": 0.79,
+      "promotions": {}
+    },
+    "bosui": {
+      "AH": 0.99,
+      "JUMBO": 0.89,
+      "LIDL": 0.69,
+      "ALDI": 0.75,
+      "promotions": {}
+    },
+    "paksoi": {
+      "AH": 1.49,
+      "JUMBO": 1.39,
+      "LIDL": 1.09,
+      "ALDI": 1.15,
+      "promotions": {}
+    },
+    "boerenkool": {
+      "AH": 1.79,
+      "JUMBO": 1.69,
+      "LIDL": 1.29,
+      "ALDI": 0.99,
+      "promotions": {
+        "ALDI": {
+          "type": "FOLDER",
+          "label": "Folderactie · -49%",
+          "wasPrice": 1.95,
+          "validUntil": "zo 20 dec",
+          "sourceUrl": "https://www.aldi.nl/aanbiedingen.html"
+        }
+      }
+    },
+    "andijvie": {
+      "AH": 1.59,
+      "JUMBO": 1.49,
+      "LIDL": 1.19,
+      "ALDI": 1.19,
+      "promotions": {}
+    },
+    "sperziebonen": {
+      "AH": 2.19,
+      "JUMBO": 1.99,
+      "LIDL": 1.59,
+      "ALDI": 1.55,
+      "promotions": {}
+    },
+    "groene pesto": {
+      "AH": 2.29,
+      "JUMBO": 1.99,
+      "LIDL": 1.49,
+      "ALDI": 1.59,
+      "promotions": {}
+    },
+    "passata": {
+      "AH": 1.29,
+      "JUMBO": 1.19,
+      "LIDL": 0.89,
+      "ALDI": 0.85,
+      "promotions": {}
+    },
+    "sojasaus": {
+      "AH": 1.99,
+      "JUMBO": 1.85,
+      "LIDL": 1.39,
+      "ALDI": 1.49,
+      "promotions": {}
+    },
+    "ketjap manis": {
+      "AH": 1.89,
+      "JUMBO": 1.79,
+      "LIDL": 1.35,
+      "ALDI": 1.39,
+      "promotions": {}
+    },
+    "teriyakisaus": {
+      "AH": 2.19,
+      "JUMBO": 1.99,
+      "LIDL": 1.59,
+      "ALDI": 1.65,
+      "promotions": {}
+    },
+    "kokosmelk": {
+      "AH": 1.69,
+      "JUMBO": 1.55,
+      "LIDL": 1.19,
+      "ALDI": 1.15,
+      "promotions": {}
+    },
+    "gele currypasta": {
+      "AH": 2.29,
+      "JUMBO": 2.15,
+      "LIDL": 1.69,
+      "ALDI": 1.75,
+      "promotions": {}
+    },
+    "cashewnoten": {
+      "AH": 2.79,
+      "JUMBO": 2.59,
+      "LIDL": 2.19,
+      "ALDI": 2.15,
+      "promotions": {}
+    },
+    "olijven": {
+      "AH": 1.89,
+      "JUMBO": 1.79,
+      "LIDL": 1.29,
+      "ALDI": 1.35,
+      "promotions": {}
+    },
+    "citroen": {
+      "AH": 0.79,
+      "JUMBO": 0.69,
+      "LIDL": 0.55,
+      "ALDI": 0.55,
+      "promotions": {}
+    },
+    "verse basilicum": {
+      "AH": 1.69,
+      "JUMBO": 1.59,
+      "LIDL": 1.19,
+      "ALDI": 1.25,
+      "promotions": {}
+    },
+    "verse peterselie": {
+      "AH": 1.49,
+      "JUMBO": 1.39,
+      "LIDL": 0.99,
+      "ALDI": 1.05,
+      "promotions": {}
+    },
+    "rode peper": {
+      "AH": 0.99,
+      "JUMBO": 0.89,
+      "LIDL": 0.69,
+      "ALDI": 0.69,
+      "promotions": {}
+    },
+    "melk": {
+      "AH": 1.39,
+      "JUMBO": 1.35,
+      "LIDL": 1.19,
+      "ALDI": 1.19,
+      "promotions": {}
+    },
+    "roomboter": {
+      "AH": 2.69,
+      "JUMBO": 2.59,
+      "LIDL": 2.19,
+      "ALDI": 2.15,
+      "promotions": {}
+    },
+    "olijfolie": {
+      "AH": 5.99,
+      "JUMBO": 5.79,
+      "LIDL": 4.99,
+      "ALDI": 4.89,
+      "promotions": {}
+    },
+    "kabeljauw": {
+      "AH": 6.79,
+      "JUMBO": 6.49,
+      "LIDL": 5.79,
+      "ALDI": 5.89,
+      "promotions": {}
+    },
+    "bloemkool": {
+      "AH": 1.89,
+      "JUMBO": 1.79,
+      "LIDL": 1.39,
+      "ALDI": 1.35,
+      "promotions": {}
+    },
+    "spruitjes": {
+      "AH": 1.49,
+      "JUMBO": 0.79,
+      "LIDL": 0.99,
+      "ALDI": 0.95,
+      "promotions": {
+        "JUMBO": {
+          "type": "RECLAME",
+          "label": "Reclamefolder · voor 0,79",
+          "wasPrice": null,
+          "validUntil": "zo 20 dec",
+          "sourceUrl": "https://www.jumbo.com/aanbiedingen"
+        }
+      }
+    },
+    "zoete aardappel": {
+      "AH": 2.19,
+      "JUMBO": 1.99,
+      "LIDL": 1.59,
+      "ALDI": 1.39,
+      "promotions": {
+        "ALDI": {
+          "type": "FOLDER",
+          "label": "Folderactie · OP=OP",
+          "wasPrice": null,
+          "validUntil": "zo 20 dec",
+          "sourceUrl": "https://www.aldi.nl/aanbiedingen.html"
+        }
+      }
+    },
+    "kikkererwten": {
+      "AH": 1.19,
+      "JUMBO": 1.09,
+      "LIDL": 0.79,
+      "ALDI": 0.79,
+      "promotions": {}
+    },
+    "rode linzen": {
+      "AH": 1.69,
+      "JUMBO": 1.59,
+      "LIDL": 1.25,
+      "ALDI": 1.25,
+      "promotions": {}
+    },
+    "tortillawraps": {
+      "AH": 2.19,
+      "JUMBO": 1.99,
+      "LIDL": 1.49,
+      "ALDI": 1.49,
+      "promotions": {}
+    },
+    "varkenshaas": {
+      "AH": 7.49,
+      "JUMBO": 6.99,
+      "LIDL": 5.99,
+      "ALDI": 6.19,
+      "promotions": {}
+    },
+    "biefstuk": {
+      "AH": 7.99,
+      "JUMBO": 3.99,
+      "LIDL": 5.99,
+      "ALDI": 6.59,
+      "promotions": {
+        "JUMBO": {
+          "type": "RECLAME",
+          "label": "Reclamefolder · 1+1 gratis",
+          "wasPrice": 7.98,
+          "validUntil": "zo 20 dec",
+          "sourceUrl": "https://www.jumbo.com/aanbiedingen"
+        },
+        "LIDL": {
+          "type": "FOLDER",
+          "label": "Folderactie · rund 350g",
+          "wasPrice": 7.49,
+          "validUntil": "zo 20 dec",
+          "sourceUrl": "https://www.voordeelmuis.nl/cgi-bin/v.cgi?a=w&w=26"
+        }
+      }
+    },
+    "tauge": {
+      "AH": 1.19,
+      "JUMBO": 1.09,
+      "LIDL": 0.79,
+      "ALDI": 0.79,
+      "promotions": {}
+    },
+    "mais": {
+      "AH": 1.29,
+      "JUMBO": 1.19,
+      "LIDL": 0.85,
+      "ALDI": 0.85,
+      "promotions": {}
+    },
+    "zwarte bonen": {
+      "AH": 1.29,
+      "JUMBO": 1.19,
+      "LIDL": 0.85,
+      "ALDI": 0.85,
+      "promotions": {}
+    }
+  },
+  "deals": [
+    {
+      "id": "live-JUMBO-0-1797602678284",
+      "product": "Spruiten",
+      "catalogKey": "spruitjes",
+      "store": "JUMBO",
+      "type": "RECLAME",
+      "label": "Reclamefolder · voor 0,79",
+      "actionPrice": 0.79,
+      "wasPrice": null,
+      "validUntil": "zo 20 dec",
+      "sourceUrl": "https://www.jumbo.com/aanbiedingen"
+    },
+    {
+      "id": "live-JUMBO-1-1797602678284",
+      "product": "Biefstuk",
+      "catalogKey": "biefstuk",
+      "store": "JUMBO",
+      "type": "RECLAME",
+      "label": "Reclamefolder · 1+1 gratis",
+      "actionPrice": 3.99,
+      "wasPrice": 7.98,
+      "validUntil": "zo 20 dec",
+      "sourceUrl": "https://www.jumbo.com/aanbiedingen"
+    },
+    {
+      "id": "live-JUMBO-2-1797602678284",
+      "product": "Zoete aardappelen",
+      "store": "JUMBO",
+      "type": "RECLAME",
+      "label": "Reclamefolder · voor 2,49",
+      "actionPrice": 2.49,
+      "wasPrice": null,
+      "validUntil": "zo 20 dec",
+      "sourceUrl": "https://www.jumbo.com/aanbiedingen"
+    },
+    {
+      "id": "live-JUMBO-3-1797602678284",
+      "product": "Aubergine",
+      "catalogKey": "aubergine",
+      "store": "JUMBO",
+      "type": "RECLAME",
+      "label": "Reclamefolder · voor 0,89",
+      "actionPrice": 0.89,
+      "wasPrice": null,
+      "validUntil": "zo 20 dec",
+      "sourceUrl": "https://www.jumbo.com/aanbiedingen"
+    },
+    {
+      "id": "live-JUMBO-4-1797602678284",
+      "product": "Roerbakgarnalen",
+      "catalogKey": "garnalen",
+      "store": "JUMBO",
+      "type": "RECLAME",
+      "label": "Reclamefolder · 1+1 gratis",
+      "actionPrice": 4.99,
+      "wasPrice": 9.98,
+      "validUntil": "zo 20 dec",
+      "sourceUrl": "https://www.jumbo.com/aanbiedingen"
+    },
+    {
+      "id": "live-ALDI-5-1797602678284",
+      "product": "Spruiten",
+      "store": "ALDI",
+      "type": "FOLDER",
+      "label": "Folderactie · -37%",
+      "actionPrice": 1.19,
+      "wasPrice": 1.89,
+      "validUntil": "zo 20 dec",
+      "sourceUrl": "https://www.aldi.nl/aanbiedingen.html"
+    },
+    {
+      "id": "live-ALDI-6-1797602678284",
+      "product": "Zoete aardappelen",
+      "catalogKey": "zoete aardappel",
+      "store": "ALDI",
+      "type": "FOLDER",
+      "label": "Folderactie · OP=OP",
+      "actionPrice": 1.39,
+      "wasPrice": null,
+      "validUntil": "zo 20 dec",
+      "sourceUrl": "https://www.aldi.nl/aanbiedingen.html"
+    },
+    {
+      "id": "live-ALDI-7-1797602678284",
+      "product": "Boerenkool",
+      "catalogKey": "boerenkool",
+      "store": "ALDI",
+      "type": "FOLDER",
+      "label": "Folderactie · -49%",
+      "actionPrice": 0.99,
+      "wasPrice": 1.95,
+      "validUntil": "zo 20 dec",
+      "sourceUrl": "https://www.aldi.nl/aanbiedingen.html"
+    },
+    {
+      "id": "live-ALDI-8-1797602678284",
+      "product": "Romatomaten",
+      "store": "ALDI",
+      "type": "FOLDER",
+      "label": "Folderactie · -48%",
+      "actionPrice": 1.49,
+      "wasPrice": 2.89,
+      "validUntil": "zo 20 dec",
+      "sourceUrl": "https://www.aldi.nl/aanbiedingen.html"
+    },
+    {
+      "id": "live-ALDI-9-1797602678284",
+      "product": "Eetrijpe mango",
+      "store": "ALDI",
+      "type": "FOLDER",
+      "label": "Folderactie · -22%",
+      "actionPrice": 1.39,
+      "wasPrice": 1.79,
+      "validUntil": "zo 20 dec",
+      "sourceUrl": "https://www.aldi.nl/aanbiedingen.html"
+    },
+    {
+      "id": "live-AH-10-1797602678284",
+      "product": "rundergehakt",
+      "catalogKey": "rundergehakt",
+      "store": "AH",
+      "type": "BONUS",
+      "label": "AH Bonus · 500g",
+      "actionPrice": 4.49,
+      "wasPrice": 5.49,
+      "validUntil": "zo 20 dec",
+      "sourceUrl": "https://www.voordeelmuis.nl/cgi-bin/v.cgi?a=w&w=17"
+    },
+    {
+      "id": "live-AH-11-1797602678284",
+      "product": "avocado",
+      "store": "AH",
+      "type": "BONUS",
+      "label": "AH Bonus · 3 stuks",
+      "actionPrice": 3.99,
+      "wasPrice": 4.99,
+      "validUntil": "zo 20 dec",
+      "sourceUrl": "https://www.voordeelmuis.nl/cgi-bin/v.cgi?a=w&w=17"
+    },
+    {
+      "id": "live-AH-12-1797602678284",
+      "product": "stoofperen",
+      "store": "AH",
+      "type": "BONUS",
+      "label": "AH Bonus · excellent bak",
+      "actionPrice": 2.99,
+      "wasPrice": 3.79,
+      "validUntil": "zo 20 dec",
+      "sourceUrl": "https://www.voordeelmuis.nl/cgi-bin/v.cgi?a=w&w=17"
+    },
+    {
+      "id": "live-AH-13-1797602678284",
+      "product": "spekreepjes",
+      "catalogKey": "spekblokjes",
+      "store": "AH",
+      "type": "BONUS",
+      "label": "AH Bonus · voordeel",
+      "actionPrice": 1.79,
+      "wasPrice": 2.29,
+      "validUntil": "zo 20 dec",
+      "sourceUrl": "https://www.voordeelmuis.nl/cgi-bin/v.cgi?a=w&w=17"
+    },
+    {
+      "id": "live-AH-14-1797602678284",
+      "product": "beenham",
+      "store": "AH",
+      "type": "BONUS",
+      "label": "AH Bonus · excellent",
+      "actionPrice": 4.99,
+      "wasPrice": 6.49,
+      "validUntil": "zo 20 dec",
+      "sourceUrl": "https://www.voordeelmuis.nl/cgi-bin/v.cgi?a=w&w=17"
+    },
+    {
+      "id": "live-LIDL-15-1797602678284",
+      "product": "broccoli",
+      "store": "LIDL",
+      "type": "FOLDER",
+      "label": "Folderactie · 500g",
+      "actionPrice": 1.29,
+      "wasPrice": 1.79,
+      "validUntil": "zo 20 dec",
+      "sourceUrl": "https://www.voordeelmuis.nl/cgi-bin/v.cgi?a=w&w=26"
+    },
+    {
+      "id": "live-LIDL-16-1797602678284",
+      "product": "spruitjes",
+      "store": "LIDL",
+      "type": "FOLDER",
+      "label": "Folderactie · 750g",
+      "actionPrice": 1.39,
+      "wasPrice": 1.89,
+      "validUntil": "zo 20 dec",
+      "sourceUrl": "https://www.voordeelmuis.nl/cgi-bin/v.cgi?a=w&w=26"
+    },
+    {
+      "id": "live-LIDL-17-1797602678284",
+      "product": "paprika",
+      "store": "LIDL",
+      "type": "FOLDER",
+      "label": "Folderactie · 500g",
+      "actionPrice": 1.49,
+      "wasPrice": 1.99,
+      "validUntil": "zo 20 dec",
+      "sourceUrl": "https://www.voordeelmuis.nl/cgi-bin/v.cgi?a=w&w=26"
+    },
+    {
+      "id": "live-LIDL-18-1797602678284",
+      "product": "rundergehakt",
+      "store": "LIDL",
+      "type": "FOLDER",
+      "label": "Folderactie · 1 kilo",
+      "actionPrice": 7.99,
+      "wasPrice": 9.49,
+      "validUntil": "zo 20 dec",
+      "sourceUrl": "https://www.voordeelmuis.nl/cgi-bin/v.cgi?a=w&w=26"
+    },
+    {
+      "id": "live-LIDL-19-1797602678284",
+      "product": "biefstuk",
+      "catalogKey": "biefstuk",
+      "store": "LIDL",
+      "type": "FOLDER",
+      "label": "Folderactie · rund 350g",
+      "actionPrice": 5.99,
+      "wasPrice": 7.49,
+      "validUntil": "zo 20 dec",
+      "sourceUrl": "https://www.voordeelmuis.nl/cgi-bin/v.cgi?a=w&w=26"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Jumbo Weekaanbiedingen",
+      "url": "https://www.jumbo.com/aanbiedingen"
+    },
+    {
+      "title": "Aldi Folder Aanbiedingen",
+      "url": "https://www.aldi.nl/aanbiedingen.html"
+    },
+    {
+      "title": "Albert Heijn Bonus Folder (Voordeelmuis)",
+      "url": "https://www.voordeelmuis.nl/cgi-bin/v.cgi?a=w&w=17"
+    },
+    {
+      "title": "Lidl Folder Aanbiedingen (Voordeelmuis)",
+      "url": "https://www.voordeelmuis.nl/cgi-bin/v.cgi?a=w&w=26"
+    }
+  ],
+  "validRange": "ma 14 t/m zo 20 dec 2026",
+  "summary": "In week 51 zijn er volop feestelijke kerstaanbiedingen bij Jumbo, Albert Heijn, Lidl en Aldi met scherpe kortingen op groenten, vlees, vis en verse ingrediënten voor het kerstdiner.",
+  "version": "4.4.0-live",
+  "updatedAt": "2026-12-18T14:03:45.857Z",
+  "autoSync": true,
+  "liveApiEndpoint": "https://raw.githubusercontent.com/JOUW-GEBRUIKERSNAAM/JOUW-REPO/main/prijzen.json",
+  "githubRawUrl": "https://raw.githubusercontent.com/JOUW-GEBRUIKERSNAAM/JOUW-REPO/main/prijzen.json"
+}
