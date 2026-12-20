@@ -910,6 +910,6 @@
   "version": "4.4.0-live",
   "updatedAt": "2026-12-18T14:03:45.857Z",
   "autoSync": true,
-  "liveApiEndpoint": "https://raw.githubusercontent.com/JOUW-GEBRUIKERSNAAM/JOUW-REPO/main/prijzen.json",
+  "liveApiEndpoint": "liveApiEndpoint": "https://raw.githubusercontent.com/SlimBoodschappen/SmaakKompas/refs/heads/main/prijzen.json",
   "githubRawUrl": "https://raw.githubusercontent.com/JOUW-GEBRUIKERSNAAM/JOUW-REPO/main/prijzen.json"
 }
